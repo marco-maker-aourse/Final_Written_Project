@@ -1,3 +1,5 @@
 node_modules/
 .vscode/
 .php-preview-router.php
+package.json
+package-lock.json
